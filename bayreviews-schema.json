@@ -1,0 +1,29 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://targetbay.com/products/bayreviews/#software",
+  "name": "BayReviews",
+  "url": "https://targetbay.com/products/bayreviews/",
+  "description": "BayReviews is an ecommerce review management software that helps online stores collect, manage, display, and analyze customer reviews, ratings, photo reviews, video reviews, and user-generated content.",
+  "applicationCategory": "BusinessApplication",
+  "applicationSubCategory": "Ecommerce Review Management Software",
+  "operatingSystem": "Web",
+  "provider": {
+    "@type": "Organization",
+    "@id": "https://targetbay.com/#organization",
+    "name": "TargetBay",
+    "url": "https://targetbay.com/"
+  },
+  "featureList": [
+    "Product review collection",
+    "Website review collection",
+    "Photo and video reviews",
+    "Automated review request emails",
+    "Customer questions and answers",
+    "Review moderation",
+    "Review widgets and carousels",
+    "Review analytics and reporting",
+    "Review syndication"
+  ]
+}
