@@ -1,0 +1,23 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "@id": "https://targetbay.com/products/bayreviews/#product",
+  "name": "BayReviews",
+  "url": "https://targetbay.com/products/bayreviews/",
+  "description": "BayReviews is an ecommerce customer review management platform that helps online stores collect, manage, display, and analyze product reviews, website reviews, ratings, photos, and videos.",
+  "category": "Ecommerce Review Management Software",
+  "brand": {
+    "@type": "Brand",
+    "name": "TargetBay"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "@id": "https://targetbay.com/#organization",
+    "name": "TargetBay",
+    "url": "https://targetbay.com/"
+  },
+  "isRelatedTo": {
+    "@id": "https://targetbay.com/products/bayreviews/#software"
+  }
+}
