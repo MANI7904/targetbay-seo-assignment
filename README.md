@@ -1,2 +1,2 @@
-# targetbay-seo-assignment-softwareapplications-json
+# softwareapplications-json
 softwareapplications – JSON-LD structured data 
